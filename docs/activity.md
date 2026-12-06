@@ -1,5 +1,9 @@
 # HashOrb Activity
 
+## 2026-12-06
+
+- Prepared public website search-discovery metadata, canonical URL, structured data, robots.txt and sitemap.xml. Retained existing orbital favicon and website body. Production publication and search engine submission require validation.
+
 ## 2026-10-19
 
 - Added a concise employer-facing architecture and AI-assisted engineering section to the public website, with source links and a responsive CSS diagram.
